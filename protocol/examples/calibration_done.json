@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "b7d40c11-done-1",
+  "type": "calibration_done",
+  "timestampMs": 9000,
+  "payload": {
+    "calibrationId": "cal-1"
+  }
+}

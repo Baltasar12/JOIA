@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "6f1c2a9e-ptr-1",
+  "type": "pointer",
+  "timestampMs": 1010,
+  "payload": {
+    "x": 0.5,
+    "y": 0.5,
+    "filtered": true
+  }
+}

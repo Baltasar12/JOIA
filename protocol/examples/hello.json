@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "6f1c2a9e-hello",
+  "type": "hello",
+  "timestampMs": 10,
+  "payload": {
+    "app": "JOIA iOS 0.1.0",
+    "device": "iPhone15,4"
+  }
+}

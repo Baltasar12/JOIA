@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "b7d40c11-welcome",
+  "type": "welcome",
+  "timestampMs": 20,
+  "payload": {
+    "receiver": "JOIA Windows 0.1.0",
+    "screen": {
+      "width": 1920,
+      "height": 1080
+    }
+  }
+}

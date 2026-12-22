@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "6f1c2a9e-ack-2",
+  "type": "calibration_ack",
+  "timestampMs": 2950,
+  "payload": {
+    "calibrationId": "cal-1",
+    "targetId": "point-1",
+    "status": "captured"
+  }
+}

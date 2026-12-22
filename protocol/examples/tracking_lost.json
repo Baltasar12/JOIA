@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "6f1c2a9e-lost-1",
+  "type": "tracking_lost",
+  "timestampMs": 1400,
+  "payload": {
+    "reason": "face_not_detected"
+  }
+}

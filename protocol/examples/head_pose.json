@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "6f1c2a9e-pose-1",
+  "type": "head_pose",
+  "timestampMs": 1000,
+  "payload": {
+    "yaw": 0.1,
+    "pitch": -0.04,
+    "roll": 0.0,
+    "tracking": true
+  }
+}

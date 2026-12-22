@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "6f1c2a9e-g-1",
+  "type": "gesture",
+  "timestampMs": 1200,
+  "payload": {
+    "action": "left_click",
+    "source": "left_wink"
+  }
+}

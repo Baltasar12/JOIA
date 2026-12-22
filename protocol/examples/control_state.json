@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "6f1c2a9e-st-1",
+  "type": "control_state",
+  "timestampMs": 1500,
+  "payload": {
+    "state": "PAUSED",
+    "reason": "both_eyes_5s"
+  }
+}

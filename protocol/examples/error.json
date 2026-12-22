@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "b7d40c11-err-1",
+  "type": "error",
+  "timestampMs": 30,
+  "payload": {
+    "code": "invalid_message",
+    "message": "falta payload.x"
+  }
+}

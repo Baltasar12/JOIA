@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "6f1c2a9e-cal-1",
+  "type": "calibration_start",
+  "timestampMs": 1250,
+  "payload": {
+    "calibrationId": "cal-1",
+    "phase": "calibration",
+    "targets": [
+      {
+        "targetId": "point-1",
+        "x": 0.1,
+        "y": 0.1
+      },
+      {
+        "targetId": "point-2",
+        "x": 0.5,
+        "y": 0.1
+      }
+    ]
+  }
+}
