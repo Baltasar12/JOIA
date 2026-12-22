@@ -1,0 +1,29 @@
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+TestResults/
+# Apple / Xcode
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.build/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+# Configuración y datos personales
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+data/private/
+profiles/private/
+# IDE
+.vscode/*.log
+.idea/
